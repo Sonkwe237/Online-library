@@ -1,0 +1,31 @@
+Modules de projet LMS
+
+Système de gestion de bibliothèque en ligne divisé en deux modules–
+
+ÉlèveAdministrateur
+
+Fonctionnalités d'administration
+
+Tableau de bord administrateurL'administrateur peut ajouter/mettre à jour/supprimer une catégorieL'administrateur peut ajouter/mettre à jour/supprimer l'auteurL'administrateur peut ajouter/mettre à jour/supprimer des livresL'administrateur peut délivrer un nouveau livre à l'étudiant et également mettre à jour les détails lorsque l'étudiant rend le livreL'administrateur peut rechercher un étudiant en utilisant sa carte d'étudiantL'administrateur peut également afficher les détails de l'étudiantL'administrateur peut changer son propre mot de passe
+
+Étudiants-
+
+L'étudiant peut s'inscrire et après l'inscription, il obtiendra l'identifiant de l'étudiantAprès la connexion, l'étudiant peut voir son propre tableau de bord.Les étudiants peuvent également consulter les livres répertoriés dans la bibliothèque. L'étudiant peut mettre à jour son propre profil.L'étudiant peut voir le livre émis et la date et l'heure de retour du livre.L'étudiant peut également changer son propre mot de passe.L'étudiant peut également récupérer son propre mot de passe.
+
+Comment exécuter le projet de système de gestion de bibliothèque 
+1. Téléchargez et décompressez le fichier sur la bibliothèque de copie de votre système local.
+2. Placez le dossier de la bibliothèque dans le répertoire racine
+Configuration de la base
+de données Ouvrez PHPMyAdmin
+Créez une bibliothèque de base de
+données Importez la base de données library.sql (disponible dans le package zip)
+Pour l'utilisateur
+Ouvrez Votre navigateur, placez le navigateur dans le navigateur "http://localhost/library"
+Détails de connexion pour l'utilisateur :
+Nom d'utilisateur : test@gmail.com
+Mot de passe : Test@123
+Pour le panneau d'administration
+, ouvrez Votre navigateur, placez-le dans le navigateur "http://localhost/library/admin"
+Détails de connexion pour l'administrateur :
+Nom d'utilisateur : admin
+Mot de passe : Test@123
